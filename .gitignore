@@ -1,0 +1,15 @@
+﻿# Arduino
+*.ino.*
+*.elf
+*.hex
+*.bin
+*.cpp
+*.h
+*.o
+*.a
+*.d
+*.dmp
+*.exe
+*.log
+*.pio
+build/
